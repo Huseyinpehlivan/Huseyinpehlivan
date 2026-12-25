@@ -20,7 +20,7 @@
 
 ## Hakkımda
 
-Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime devam ederken, laboratuvar, üretim ve işletme süreçleri için web tabanlı yazılımlar geliştiriyorum. İş süreçlerini dijitalleştirme, veri yönetimi, otomasyon ve yapay zekâ destekli yazılım geliştirme üzerine çalışıyorum.
+**Kimya** ve **İş Sağlığı & Güvenliği (İSG)** alanındaki saha disiplinini modern yazılım geliştirme ile birleştiriyorum. Üniversite eğitimime devam ederken; **laboratuvar, üretim ve işletme süreçlerini** dijitalleştiren web tabanlı sistemler, veri yönetimi çözümleri, süreç otomasyonları ve **yapay zekâ ajanları / yerel geliştirici araçları** geliştiriyorum. Hedefim; gerçek saha problemlerini sade, güvenilir ve ölçülebilir yazılımlarla çözmek.
 
 ### Teknolojiler ve çalışma alanlarım
 
@@ -111,7 +111,7 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 
 ## English
 
-I am a software developer, a chemistry and occupational health and safety technician, and a university student. I develop web applications that help businesses, production teams and laboratories digitize everyday workflows. My work combines practical domain experience with PHP, MySQL, automation and AI-assisted software development.
+Combining hands-on expertise in **Chemistry** and **Occupational Health & Safety (OHS)** with modern software engineering. While pursuing my university degree, I build web-based platforms for **laboratory, production, and business operations** — focusing on workflow digitalization, data management, process automation, and **AI-powered multi-agent developer tools**. My goal is turning real-world operational challenges into clean, reliable, and measurable software.
 
 ### Focus areas
 

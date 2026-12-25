@@ -11,6 +11,8 @@
 [![Website](https://img.shields.io/badge/Website-huseyinpehlivan.com-0F766E?style=for-the-badge)](https://www.huseyinpehlivan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hüseyin_Pehlivan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huseyin102/)
 [![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:huseyin@huseyinpehlivan.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/905419165377)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/HUSEYINPEHLIVAN)
 
 [🇹🇷 Türkçe](#hakkımda) · [🇬🇧 English](#english)
 

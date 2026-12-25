@@ -36,6 +36,27 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 | E-ticaret | Trendyol, ikas, Google Ads kampanya yönetimi ve ROAS raporlaması |
 | Yazılım kalitesi | VPS ortamında işlevsel testler ve güvenlik kontrolleri |
 
+### Eğitim ve sertifikalar / Certifications
+
+[![Anthropic](https://img.shields.io/badge/Anthropic-Claude_Academy-D97757?style=flat-square)](https://www.linkedin.com/in/huseyin102/details/certifications/)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Generative_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/52dfae6e-e84e-4c2d-83ee-6b121dfdae0e/badges/30547434)
+[![NVIDIA](https://img.shields.io/badge/NVIDIA-SONiC_Essentials-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.linkedin.com/in/huseyin102/details/certifications/)
+
+| Eğitim / Credential | Kurum / Issuer | Tarih / Issued |
+| --- | --- | --- |
+| Claude Academy: Claude Code in action | Anthropic | Dec 2026 |
+| Claude Academy: Claude 101 | Anthropic | Dec 2026 |
+| [Introduction to Generative AI](https://www.skills.google/public_profiles/52dfae6e-e84e-4c2d-83ee-6b121dfdae0e/badges/30547434) | Google Cloud | Dec 2026 |
+| SONiC Essentials by NVIDIA | NVIDIA | Dec 2026 |
+| Gemini Veo | BTK Akademi | Apr 2026 |
+| Windows 11 İşletim Sistemi | BTK Akademi | Apr 2026 |
+| Uçtan Uca WordPress | BTK Akademi | Apr 2026 |
+| Canva Magic Desing | BTK Akademi | Mar 2026 |
+| Ekip Kurma ve Yönetme | BTK Akademi | Mar 2026 |
+| Yapay Zekaya Giriş | BTK Akademi | Mar 2026 |
+
+[LinkedIn'de lisanslar ve sertifikalar / View credentials on LinkedIn](https://www.linkedin.com/in/huseyin102/details/certifications/)
+
 ### GitHub projelerim
 
 | Proje | İçerik |

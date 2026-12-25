@@ -36,6 +36,12 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 | E-ticaret | Trendyol, ikas, Google Ads kampanya yönetimi ve ROAS raporlaması |
 | Yazılım kalitesi | VPS ortamında işlevsel testler ve güvenlik kontrolleri |
 
+### GitHub projelerim
+
+| Proje | İçerik |
+| --- | --- |
+| [PehlivanCore Eğitim ve Test Merkezi](https://github.com/Huseyinpehlivan/YapayZekaKodlamaAOF) | Türkçe çalışma kütüphanesi ve test motoru · [Canlı demo](https://test.pehlivancore.com/quiz-demo/) · Geri bildirim ve proje dokümantasyonu |
+
 ### Seçili çalışmalar
 
 | Proje | Katkım |
@@ -66,6 +72,10 @@ I am a software developer, a chemistry and occupational health and safety techni
 - **API integration:** Custom WhatsApp API dashboards and streamlined customer communication.
 - **E-commerce:** Trendyol and ikas setup support, Google Ads optimization and ROAS reporting.
 - **Software quality:** Functional testing and security checks in VPS environments.
+
+### Public GitHub project
+
+[PehlivanCore Quiz Demo](https://github.com/Huseyinpehlivan/YapayZekaKodlamaAOF) is a Turkish-language educational project with a packaged quiz engine, study library, [live demo](https://test.pehlivancore.com/quiz-demo/) and issue tracker.
 
 ### Selected projects
 

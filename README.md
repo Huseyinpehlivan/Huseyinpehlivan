@@ -26,6 +26,10 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
 ![AI](https://img.shields.io/badge/AI--Assisted_Development-0F766E?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 | Alan | Çalışmalarım |
 | --- | --- |
@@ -56,6 +60,22 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 | Yapay Zekaya Giriş | BTK Akademi | Mar 2026 |
 
 [LinkedIn'de lisanslar ve sertifikalar / View credentials on LinkedIn](https://www.linkedin.com/in/huseyin102/details/certifications/)
+
+### ⚡ [Agent Head Office](https://github.com/Huseyinpehlivan/agent-head-office) — 3D Canlı AI Ajan Ofisi / 3D Live AI Agent Office
+
+[![Release](https://img.shields.io/github/v/release/Huseyinpehlivan/agent-head-office?color=10b981&label=Release)](https://github.com/Huseyinpehlivan/agent-head-office/releases)
+[![CI](https://img.shields.io/github/actions/workflows/ci.yml/badge.svg)](https://github.com/Huseyinpehlivan/agent-head-office/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/Huseyinpehlivan/agent-head-office?color=6366f1)](https://github.com/Huseyinpehlivan/agent-head-office/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-06b6d4.svg)](https://github.com/Huseyinpehlivan/agent-head-office/blob/main/LICENSE)
+
+**TR:** Claude Code, OpenAI Codex CLI, Hermes Agent ve özel yerel AI `.exe` / CLI araçları için **%100 yerel (`127.0.0.1`)** çalışan 3D Sanal Ofis, canlı kota monitörü (`5sa/7g/bağlam/$`), DAG akış grafı, paralel Gantt zaman çizelgesi ve gömülü terminal.
+**EN:** 100% local-first 3D Virtual Office & real-time multi-agent observability hub for Claude Code, OpenAI Codex CLI, Hermes Agent, and local AI CLIs — powered by Three.js WebGL, React 19, and Node.js.
+
+<p align="center">
+  <a href="https://github.com/Huseyinpehlivan/agent-head-office">
+    <img src="https://raw.githubusercontent.com/Huseyinpehlivan/agent-head-office/main/docs/screenshots/office-dark.png" alt="Agent Head Office — 3D Virtual Office" width="85%" />
+  </a>
+</p>
 
 ### GitHub projelerim
 

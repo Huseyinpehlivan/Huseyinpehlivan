@@ -64,11 +64,12 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 ### ⚡ [Agent Head Office](https://github.com/Huseyinpehlivan/agent-head-office) — 3D Canlı AI Ajan Ofisi / 3D Live AI Agent Office
 
 [![Release](https://img.shields.io/github/v/release/Huseyinpehlivan/agent-head-office?color=10b981&label=Release)](https://github.com/Huseyinpehlivan/agent-head-office/releases)
-[![CI](https://img.shields.io/github/actions/workflows/ci.yml/badge.svg)](https://github.com/Huseyinpehlivan/agent-head-office/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/Huseyinpehlivan/agent-head-office/ci.yml?label=CI)](https://github.com/Huseyinpehlivan/agent-head-office/actions/workflows/ci.yml)
 [![Stars](https://img.shields.io/github/stars/Huseyinpehlivan/agent-head-office?color=6366f1)](https://github.com/Huseyinpehlivan/agent-head-office/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-06b6d4.svg)](https://github.com/Huseyinpehlivan/agent-head-office/blob/main/LICENSE)
 
 **TR:** Claude Code, OpenAI Codex CLI, Hermes Agent ve özel yerel AI `.exe` / CLI araçları için **%100 yerel (`127.0.0.1`)** çalışan 3D Sanal Ofis, canlı kota monitörü (`5sa/7g/bağlam/$`), DAG akış grafı, paralel Gantt zaman çizelgesi ve gömülü terminal.
+
 **EN:** 100% local-first 3D Virtual Office & real-time multi-agent observability hub for Claude Code, OpenAI Codex CLI, Hermes Agent, and local AI CLIs — powered by Three.js WebGL, React 19, and Node.js.
 
 <p align="center">

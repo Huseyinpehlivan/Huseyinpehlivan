@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Huseyinpehlivan/Huseyinpehlivan/main/profile-banner.png" alt="HP // DEVELOPER — Hüseyin Pehlivan" width="100%" />
+</p>
+
 <div align="center">
 
 # Hüseyin Pehlivan

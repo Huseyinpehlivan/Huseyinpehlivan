@@ -61,6 +61,7 @@ Kimya ve iş sağlığı ve güvenliği teknikeriyim. Üniversite eğitimime dev
 
 | Proje | İçerik |
 | --- | --- |
+| [php-worktime](https://github.com/Huseyinpehlivan/php-worktime) | MIT lisanslı bağımsız PHP saat aralığı, gece vardiyası ve çakışma hesaplama kütüphanesi |
 | [PehlivanCore Eğitim ve Test Merkezi](https://github.com/Huseyinpehlivan/YapayZekaKodlamaAOF) | Türkçe çalışma kütüphanesi ve test motoru · [Canlı demo](https://test.pehlivancore.com/quiz-demo/) · Geri bildirim ve proje dokümantasyonu |
 
 ### Seçili çalışmalar
@@ -94,7 +95,9 @@ I am a software developer, a chemistry and occupational health and safety techni
 - **E-commerce:** Trendyol and ikas setup support, Google Ads optimization and ROAS reporting.
 - **Software quality:** Functional testing and security checks in VPS environments.
 
-### Public GitHub project
+### Public GitHub projects
+
+[php-worktime](https://github.com/Huseyinpehlivan/php-worktime) — a dependency-free, MIT-licensed PHP library for clock interval arithmetic, overnight shifts and overlap detection.
 
 [PehlivanCore Quiz Demo](https://github.com/Huseyinpehlivan/YapayZekaKodlamaAOF) is a Turkish-language educational project with a packaged quiz engine, study library, [live demo](https://test.pehlivancore.com/quiz-demo/) and issue tracker.
 
